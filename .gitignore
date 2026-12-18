@@ -1,3 +1,7 @@
+
+jenkins-kubeconfig
+token
+boutique-ca.crt
 .DS_Store
 .eclipse.buildship.core.prefs
 .gradle/
